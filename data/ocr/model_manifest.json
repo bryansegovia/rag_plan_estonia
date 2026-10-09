@@ -1,0 +1,482 @@
+{
+  "latin_PP-OCRv5_mobile_rec/.gitattributes": {
+    "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "bytes": 1575
+  },
+  "latin_PP-OCRv5_mobile_rec/config.json": {
+    "sha256": "e0f5ccc44fe86254956f27746058bc4cf88d86145668cecf22ba5dd962483c80",
+    "bytes": 17742
+  },
+  "latin_PP-OCRv5_mobile_rec/inference.json": {
+    "sha256": "820b2ee8e5072de5156c3d55124c2b03c82ef278d59f453f857c0789bacb4da1",
+    "bytes": 217712
+  },
+  "latin_PP-OCRv5_mobile_rec/inference.pdiparams": {
+    "sha256": "53cdc8b481a7394bb108f96d0fb3432b0a8f392e22c7d18f06dbb2d42b8b25f9",
+    "bytes": 7965915
+  },
+  "latin_PP-OCRv5_mobile_rec/inference.yml": {
+    "sha256": "0bbe984570f597af3638e50bdf2e8276f3ab26a61966096538b3b0d1849f5c84",
+    "bytes": 6817
+  },
+  "latin_PP-OCRv5_mobile_rec/README.md": {
+    "sha256": "897e932f55386124163c5d051ee42a7481fad52ea447c9e3b009d22e5424bada",
+    "bytes": 7085
+  },
+  "PP-DocLayout_plus-L/.gitattributes": {
+    "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "bytes": 1575
+  },
+  "PP-DocLayout_plus-L/config.json": {
+    "sha256": "adc92346e7ecc5d54dc9ed224c754c9237f56e5d88b0c9208db08cb315d66c09",
+    "bytes": 6074
+  },
+  "PP-DocLayout_plus-L/inference.json": {
+    "sha256": "99bd09c0a1b9e88d35c65c305b91711d98055fc94b4a6eecd50da02e04729384",
+    "bytes": 1081621
+  },
+  "PP-DocLayout_plus-L/inference.pdiparams": {
+    "sha256": "24ca3e2e442164505e250deef59f7ee9a54ea12dd32875c9cd6155d959dc97da",
+    "bytes": 129307978
+  },
+  "PP-DocLayout_plus-L/inference.yml": {
+    "sha256": "d60f782a16f96afb27e8280399899a94c3e9ffc694ffb2f913ea00af1c522f1e",
+    "bytes": 1838
+  },
+  "PP-DocLayout_plus-L/README.md": {
+    "sha256": "71ad672ce4071f97eded25c22f9c452180d034b8bd7ffad91a1f53843fb189a0",
+    "bytes": 7121
+  },
+  "PP-LCNet_x1_0_table_cls/.gitattributes": {
+    "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "bytes": 1575
+  },
+  "PP-LCNet_x1_0_table_cls/config.json": {
+    "sha256": "3ba2c2754d073d0e91b54fa11bcfff987dead2f94d7a8d3d57c1804071b176ab",
+    "bytes": 2539
+  },
+  "PP-LCNet_x1_0_table_cls/inference.json": {
+    "sha256": "43401e76ed7b0e34787533016ea4ec9193d5b5964c3f948991fc5b531651ef33",
+    "bytes": 104441
+  },
+  "PP-LCNet_x1_0_table_cls/inference.pdiparams": {
+    "sha256": "d0224afd9cfddf22da17407c6c78491baaa1f25922fbb312c9b0d2037c802db0",
+    "bytes": 6743918
+  },
+  "PP-LCNet_x1_0_table_cls/inference.yml": {
+    "sha256": "891b1f4b0ccddaf6aca0fce8c8a38e5ab5da9f62fb9adaa7c75e161ee03bb787",
+    "bytes": 762
+  },
+  "PP-LCNet_x1_0_table_cls/README.md": {
+    "sha256": "ab8d4e04a6d2d5adeae5efeed08fe3b33d1bda8f363116ce1bea8d1c22fbca38",
+    "bytes": 11629
+  },
+  "PP-OCRv5_server_det/.gitattributes": {
+    "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "bytes": 1575
+  },
+  "PP-OCRv5_server_det/config.json": {
+    "sha256": "436bf19010fe3879477e8599a870a0ec8ccd14ca39056805ec4ed20ab318ec04",
+    "bytes": 2871
+  },
+  "PP-OCRv5_server_det/inference.json": {
+    "sha256": "af5876933d8806a1b50d895867e0781e135cd92ff37381992828fc8d1b842d28",
+    "bytes": 402480
+  },
+  "PP-OCRv5_server_det/inference.pdiparams": {
+    "sha256": "183146fe9d9910352f68482f623bcbbb9fa7b9e8fa1463b9ad288cef00524d2d",
+    "bytes": 87932887
+  },
+  "PP-OCRv5_server_det/inference.yml": {
+    "sha256": "28fb721efc3634fc8aa677e474b9602cb815a91cf569ef357a7a553d7b3ce685",
+    "bytes": 903
+  },
+  "PP-OCRv5_server_det/README.md": {
+    "sha256": "4fd4cf7c6fc3239ede7274c3877e7a0c4424ffa7f56b2775e4e7961c24b1f107",
+    "bytes": 15912
+  },
+  "RT-DETR-L_wired_table_cell_det/.gitattributes": {
+    "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "bytes": 1575
+  },
+  "RT-DETR-L_wired_table_cell_det/config.json": {
+    "sha256": "411eaf19f4cbdfcc5bf4da8aaf15eeb57e7e98213cb721cdb890ec0fa2c1930e",
+    "bytes": 5695
+  },
+  "RT-DETR-L_wired_table_cell_det/inference.json": {
+    "sha256": "abea237f1e53d3dc3bf7ea1321dfebe78552a6070e567dfc94028b622fd575e8",
+    "bytes": 1081363
+  },
+  "RT-DETR-L_wired_table_cell_det/inference.pdiparams": {
+    "sha256": "357321c2845f0a035e8d118622649685a3cdb89d28b09a64e45a5a3df7a9fedc",
+    "bytes": 128841073
+  },
+  "RT-DETR-L_wired_table_cell_det/inference.yml": {
+    "sha256": "edf6d6180f2b9e3e666c744ee5ded38a72c6ef9056cd193250e3e55ba268acef",
+    "bytes": 1630
+  },
+  "RT-DETR-L_wired_table_cell_det/README.md": {
+    "sha256": "400b7336ab11edafd5c00fb2ceff791f2e50bc99ccc7fbe3e3e48832ae97a463",
+    "bytes": 14392
+  },
+  "RT-DETR-L_wireless_table_cell_det/.gitattributes": {
+    "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "bytes": 1575
+  },
+  "RT-DETR-L_wireless_table_cell_det/config.json": {
+    "sha256": "cf38c6c63c0c5c5b1598c19019cd4d4e6af35a14667c6ec2656aeb215b7e97e1",
+    "bytes": 5698
+  },
+  "RT-DETR-L_wireless_table_cell_det/inference.json": {
+    "sha256": "abea237f1e53d3dc3bf7ea1321dfebe78552a6070e567dfc94028b622fd575e8",
+    "bytes": 1081363
+  },
+  "RT-DETR-L_wireless_table_cell_det/inference.pdiparams": {
+    "sha256": "c0f8c9ea07be8916ece73a8acf807bd21aed3ef11969b319c2dccb2406774c34",
+    "bytes": 128841073
+  },
+  "RT-DETR-L_wireless_table_cell_det/inference.yml": {
+    "sha256": "f2d0f00ea42aacc162f72a35cf54330e392a7d669e9a1b43896d3bd77a512621",
+    "bytes": 1633
+  },
+  "RT-DETR-L_wireless_table_cell_det/README.md": {
+    "sha256": "ddba71f68d0baeb0154ecfd7da506cf7a994403cd3628a56a6df80d1f60067a9",
+    "bytes": 15124
+  },
+  "SLANet_plus/.gitattributes": {
+    "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "bytes": 1575
+  },
+  "SLANet_plus/config.json": {
+    "sha256": "de63f29e0096cbfc7dcf772ae7dabc47c3e5348f29e949d9b4dda8875e90ea31",
+    "bytes": 4897
+  },
+  "SLANet_plus/inference.json": {
+    "sha256": "aba91cd956f4a1648b0f89df94c3cf8acaa066b47e2b689d109843b40d8545a2",
+    "bytes": 315660
+  },
+  "SLANet_plus/inference.pdiparams": {
+    "sha256": "012986b0e2bfe90410618bfb4b7cf4fcb6c978caefd84c63c2934f8387b09ab8",
+    "bytes": 7666515
+  },
+  "SLANet_plus/inference.yml": {
+    "sha256": "8a6372d3269a6f112fe13a2da7952a84da6e112c10a3146cbb43de5bd01d19fa",
+    "bytes": 2035
+  },
+  "SLANet_plus/README.md": {
+    "sha256": "a58bdd49c26b01af9d81c5d90684e2f303a4ebe26327d73f49a1ac1e64c80c63",
+    "bytes": 15347
+  },
+  "SLANeXt_wired/.gitattributes": {
+    "sha256": "a3a43406012ee8c7b9b38dfab1b11610f33e8245cd864a9a9302d042616a859e",
+    "bytes": 1575
+  },
+  "SLANeXt_wired/config.json": {
+    "sha256": "1379eb21de34e69e3c5e68492304751db7f139037487c2c62133cdb22233993d",
+    "bytes": 4948
+  },
+  "SLANeXt_wired/inference.json": {
+    "sha256": "5b872f08e74f628ca1db8405db147e82e6e0c7cb358e101fd01cdafc946632d8",
+    "bytes": 959302
+  },
+  "SLANeXt_wired/inference.pdiparams": {
+    "sha256": "ff0362a30f707fa7d27d8453c4396b992fca287377a42d01515bca6eeb3908f5",
+    "bytes": 364771513
+  },
+  "SLANeXt_wired/inference.yml": {
+    "sha256": "abbbd1b4dc6b1a2e9cd34c035514da53a1a6b1ec267292b0b8802025650a33bf",
+    "bytes": 2066
+  },
+  "SLANeXt_wired/README.md": {
+    "sha256": "6e5529b446ac4ece9afdbabc006407b849171921a0687665199ca6be06fdc504",
+    "bytes": 12912
+  },
+  "latin_PP-OCRv5_mobile_rec/.cache/huggingface/.gitignore": {
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "bytes": 1
+  },
+  "latin_PP-OCRv5_mobile_rec/.cache/huggingface/CACHEDIR.TAG": {
+    "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "bytes": 195
+  },
+  "latin_PP-OCRv5_mobile_rec/.cache/huggingface/download/.gitattributes.metadata": {
+    "sha256": "6757e543721f496644dfd88863f954b80644137e850fc7c4f14d1bbf347e1f17",
+    "bytes": 104
+  },
+  "latin_PP-OCRv5_mobile_rec/.cache/huggingface/download/config.json.metadata": {
+    "sha256": "c7435da7f63090262ca9836542d414ae46a7d730a782fe3c9427d84ca3417edd",
+    "bytes": 104
+  },
+  "latin_PP-OCRv5_mobile_rec/.cache/huggingface/download/inference.json.metadata": {
+    "sha256": "08dc2811e7c87f61efbb203a9ff64b56c614c71003d456376037222363c94f35",
+    "bytes": 103
+  },
+  "latin_PP-OCRv5_mobile_rec/.cache/huggingface/download/inference.pdiparams.metadata": {
+    "sha256": "2adce2d9775321a9a8b1b17d349caab05951a9ea3e5b9455773c374dfeea5faa",
+    "bytes": 127
+  },
+  "latin_PP-OCRv5_mobile_rec/.cache/huggingface/download/inference.yml.metadata": {
+    "sha256": "74c2b1b70bdcb35b1a10e231ae73a88c747460064b3da40fde0d5802a237da89",
+    "bytes": 103
+  },
+  "latin_PP-OCRv5_mobile_rec/.cache/huggingface/download/README.md.metadata": {
+    "sha256": "d527fefe0af846075f0a0e87459fe00804986c4b0cbe79c1bc90c41ee956046f",
+    "bytes": 104
+  },
+  "latin_PP-OCRv5_mobile_rec/.cache/huggingface/trees/ab2cd5cc5fa6309be2e5acdfe66eca2c2c127d57.json": {
+    "sha256": "aef81a9d35b99aa3a49b35cc47a61ae19dc7c3e4c52bb01a8e61568f5fd3f593",
+    "bytes": 870
+  },
+  "PP-DocLayout_plus-L/.cache/huggingface/.gitignore": {
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "bytes": 1
+  },
+  "PP-DocLayout_plus-L/.cache/huggingface/CACHEDIR.TAG": {
+    "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "bytes": 195
+  },
+  "PP-DocLayout_plus-L/.cache/huggingface/download/.gitattributes.metadata": {
+    "sha256": "89e8cc26df95d6df37326260779e95ac5a268bd1fb40b69f9e20127175f72af1",
+    "bytes": 103
+  },
+  "PP-DocLayout_plus-L/.cache/huggingface/download/config.json.metadata": {
+    "sha256": "3df2c32e3ab554c067018f904b5cd6becdf57b835cf6c7baa5316b9a2c2661cf",
+    "bytes": 104
+  },
+  "PP-DocLayout_plus-L/.cache/huggingface/download/inference.json.metadata": {
+    "sha256": "4cb908cede28ebeec6f002a02ebe1fb7f967fc35a28cb5ebef3a88f46dd8139f",
+    "bytes": 104
+  },
+  "PP-DocLayout_plus-L/.cache/huggingface/download/inference.pdiparams.metadata": {
+    "sha256": "555eefd72f61af4f963cfbf0eb354060bd7149e2d74bba36b4527fdff9f69b10",
+    "bytes": 128
+  },
+  "PP-DocLayout_plus-L/.cache/huggingface/download/inference.yml.metadata": {
+    "sha256": "4f98d663968cc5cf5781dd0ea3fa492a116e65b43e9e1cb6d648fb2d3b92f932",
+    "bytes": 104
+  },
+  "PP-DocLayout_plus-L/.cache/huggingface/download/README.md.metadata": {
+    "sha256": "291290e03a8c744850abfd4f1879c79e783cbba572fa6a84d2c6fb443135aaff",
+    "bytes": 104
+  },
+  "PP-DocLayout_plus-L/.cache/huggingface/trees/aa52b8528c84f9b1a34ac3a88fe0e576edb9d11d.json": {
+    "sha256": "17a5fde0829d0a1cf4e1de898d9d24f50b9fc3f2444b1559a14d1a3a478d5b38",
+    "bytes": 874
+  },
+  "PP-LCNet_x1_0_table_cls/.cache/huggingface/.gitignore": {
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "bytes": 1
+  },
+  "PP-LCNet_x1_0_table_cls/.cache/huggingface/CACHEDIR.TAG": {
+    "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "bytes": 195
+  },
+  "PP-LCNet_x1_0_table_cls/.cache/huggingface/download/.gitattributes.metadata": {
+    "sha256": "86050c67b5f2108a5caf046ff26a9c3e161161f0b42a4718c69c5c09dc96ae14",
+    "bytes": 104
+  },
+  "PP-LCNet_x1_0_table_cls/.cache/huggingface/download/config.json.metadata": {
+    "sha256": "a4515e683b298cd6c920f233253229fe415c6540596f96a848d5622c9bb7cd3c",
+    "bytes": 104
+  },
+  "PP-LCNet_x1_0_table_cls/.cache/huggingface/download/inference.json.metadata": {
+    "sha256": "fe4b07c48de5aa0fe49db7fb2478d85ea8b4ff67d4f0392fc053e6ae88eae619",
+    "bytes": 104
+  },
+  "PP-LCNet_x1_0_table_cls/.cache/huggingface/download/inference.pdiparams.metadata": {
+    "sha256": "6fc8d5ed972a9e5cec8f373b2e735cdd8e72c5bbcb201f6783de32ba62463345",
+    "bytes": 127
+  },
+  "PP-LCNet_x1_0_table_cls/.cache/huggingface/download/inference.yml.metadata": {
+    "sha256": "3db18dd6edf95374a4314a596e3690c7aca13e44cabe1e5e7429d06cddb8c6e2",
+    "bytes": 104
+  },
+  "PP-LCNet_x1_0_table_cls/.cache/huggingface/download/README.md.metadata": {
+    "sha256": "54ab9350694a6db5bb98ca482d67fe4ff314a5e68db5bb35029e8fa20d10ce47",
+    "bytes": 104
+  },
+  "PP-LCNet_x1_0_table_cls/.cache/huggingface/trees/2fa6323e7dab88fa883081db1460995f46af2922.json": {
+    "sha256": "4edd82267353fc399e8406db3ce2c944e418c4542df7a9ed8012907b1a99e004",
+    "bytes": 869
+  },
+  "PP-OCRv5_server_det/.cache/huggingface/.gitignore": {
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "bytes": 1
+  },
+  "PP-OCRv5_server_det/.cache/huggingface/CACHEDIR.TAG": {
+    "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "bytes": 195
+  },
+  "PP-OCRv5_server_det/.cache/huggingface/download/.gitattributes.metadata": {
+    "sha256": "0a7604c7b5c8e774ebb6e4135908adc911cf13a99472434f8a29391627eb4a2f",
+    "bytes": 103
+  },
+  "PP-OCRv5_server_det/.cache/huggingface/download/config.json.metadata": {
+    "sha256": "a233f85caee036bed23fb9feee8fe89a3d95308190cbea5f33d991aab3ed1685",
+    "bytes": 104
+  },
+  "PP-OCRv5_server_det/.cache/huggingface/download/inference.json.metadata": {
+    "sha256": "6c951caa10deede799a151a0f8c617a82489c410ac94835a17230da2bd7f83ae",
+    "bytes": 103
+  },
+  "PP-OCRv5_server_det/.cache/huggingface/download/inference.pdiparams.metadata": {
+    "sha256": "c34bdfbc3b548d0e36cbf250c3e8b571f8fbf7b680d496b7f66ab1ad8be697fd",
+    "bytes": 127
+  },
+  "PP-OCRv5_server_det/.cache/huggingface/download/inference.yml.metadata": {
+    "sha256": "ffbbdab342d2784939a068954164a60d84014e7ba48eb10827dc1e4ae081595d",
+    "bytes": 103
+  },
+  "PP-OCRv5_server_det/.cache/huggingface/download/README.md.metadata": {
+    "sha256": "5f6188adf72aaefce943e482f8c7186b810dbe453de3f762afbcce93b41c2511",
+    "bytes": 104
+  },
+  "PP-OCRv5_server_det/.cache/huggingface/trees/ca867c897ecbca8873081573a802ad70d499cb94.json": {
+    "sha256": "647b6d2a62d47e95710710b28fca63b633600ad75fbe73e5a5eaaf0e3a522faf",
+    "bytes": 871
+  },
+  "RT-DETR-L_wired_table_cell_det/.cache/huggingface/.gitignore": {
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "bytes": 1
+  },
+  "RT-DETR-L_wired_table_cell_det/.cache/huggingface/CACHEDIR.TAG": {
+    "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "bytes": 195
+  },
+  "RT-DETR-L_wired_table_cell_det/.cache/huggingface/download/.gitattributes.metadata": {
+    "sha256": "eb1701d6a50396d1e91eceb1a94990f83acaa4e3792aff92bdec79ca0491af79",
+    "bytes": 104
+  },
+  "RT-DETR-L_wired_table_cell_det/.cache/huggingface/download/config.json.metadata": {
+    "sha256": "2536b19dbd86e23ebb4d04925632fe1730cf28247d2379e8ce2e624c5de63763",
+    "bytes": 104
+  },
+  "RT-DETR-L_wired_table_cell_det/.cache/huggingface/download/inference.json.metadata": {
+    "sha256": "6ee6f65d7c4070185417efcb9d25f36034a64c05a948b61b321156db7c2ccadf",
+    "bytes": 104
+  },
+  "RT-DETR-L_wired_table_cell_det/.cache/huggingface/download/inference.pdiparams.metadata": {
+    "sha256": "f948611b1e253797d6464d2cfc5ed4c71a86d8273c173ed7deb32ea4548f0990",
+    "bytes": 128
+  },
+  "RT-DETR-L_wired_table_cell_det/.cache/huggingface/download/inference.yml.metadata": {
+    "sha256": "4b40b96f778362538d0d4c937c0773735f1b150bc72efcfbf43955491d77408f",
+    "bytes": 104
+  },
+  "RT-DETR-L_wired_table_cell_det/.cache/huggingface/download/README.md.metadata": {
+    "sha256": "f9567345f20366405551717ca5cd6de3cbd8a54595806a1e4c8ddb2b8b076db7",
+    "bytes": 104
+  },
+  "RT-DETR-L_wired_table_cell_det/.cache/huggingface/trees/e2bd53c06b3a815d86acbf5c6779dada58819cfe.json": {
+    "sha256": "50f390e4e98baadd3eac41eba2a31855e501ad7e3adae8ea470b4bea3da0b131",
+    "bytes": 875
+  },
+  "RT-DETR-L_wireless_table_cell_det/.cache/huggingface/.gitignore": {
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "bytes": 1
+  },
+  "RT-DETR-L_wireless_table_cell_det/.cache/huggingface/CACHEDIR.TAG": {
+    "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "bytes": 195
+  },
+  "RT-DETR-L_wireless_table_cell_det/.cache/huggingface/download/.gitattributes.metadata": {
+    "sha256": "94473ad77f77fcbabd2deda700b45cda9e57719de2599d44bdaec0748b6c26ca",
+    "bytes": 103
+  },
+  "RT-DETR-L_wireless_table_cell_det/.cache/huggingface/download/config.json.metadata": {
+    "sha256": "88ad526840fd83ffa9e078a1cbcc2d8d0f67840d28626b648afdac2a695b3405",
+    "bytes": 103
+  },
+  "RT-DETR-L_wireless_table_cell_det/.cache/huggingface/download/inference.json.metadata": {
+    "sha256": "c4d1e0eb05bc710a1f93e001789d9a128012943258f7bfeab04ed634351f354d",
+    "bytes": 104
+  },
+  "RT-DETR-L_wireless_table_cell_det/.cache/huggingface/download/inference.pdiparams.metadata": {
+    "sha256": "d057ffc57ac98b1298fe4a41b517c1eae3f439076feb2fed8ee6e196000711fc",
+    "bytes": 128
+  },
+  "RT-DETR-L_wireless_table_cell_det/.cache/huggingface/download/inference.yml.metadata": {
+    "sha256": "6f8806b34b6814372140eded031c0984be545e8b962abae51c8c3923a07319e5",
+    "bytes": 104
+  },
+  "RT-DETR-L_wireless_table_cell_det/.cache/huggingface/download/README.md.metadata": {
+    "sha256": "5f875d48a3a39f06a4b23b0f997d25b0607b777cdc96c8d4810feb66acde4d8e",
+    "bytes": 103
+  },
+  "RT-DETR-L_wireless_table_cell_det/.cache/huggingface/trees/25ca86356a601c877476bb0dcc5fd09153d9d64d.json": {
+    "sha256": "64460cc13237282bfb720d742b9da3e00be716a3fb059139612cab17ac93ac7b",
+    "bytes": 875
+  },
+  "SLANet_plus/.cache/huggingface/.gitignore": {
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "bytes": 1
+  },
+  "SLANet_plus/.cache/huggingface/CACHEDIR.TAG": {
+    "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "bytes": 195
+  },
+  "SLANet_plus/.cache/huggingface/download/.gitattributes.metadata": {
+    "sha256": "0ff345e116269a7345fec198e9ca91a043f72883ea9c237bad59e8c19083e964",
+    "bytes": 103
+  },
+  "SLANet_plus/.cache/huggingface/download/config.json.metadata": {
+    "sha256": "f202aaad5ab3173c0a8cecc1fd97a9218f81f26f057701ea07a308827a059715",
+    "bytes": 104
+  },
+  "SLANet_plus/.cache/huggingface/download/inference.json.metadata": {
+    "sha256": "24d0c26dec00d6acb7aa8caf79232507b44abf310d712ceb9b32251d1bccbb07",
+    "bytes": 104
+  },
+  "SLANet_plus/.cache/huggingface/download/inference.pdiparams.metadata": {
+    "sha256": "7e02e8d7a5640143b007fbaade9830e2c52d950bff96e981b45cc8cd3d64e4cb",
+    "bytes": 128
+  },
+  "SLANet_plus/.cache/huggingface/download/inference.yml.metadata": {
+    "sha256": "b607efee9189d335adbb3d38384a587a586b9bb745a3cf6f8b36659eab4ab301",
+    "bytes": 104
+  },
+  "SLANet_plus/.cache/huggingface/download/README.md.metadata": {
+    "sha256": "db41ade987ed5342273d6cb24775c9eac909060ea37716a2b015d0dbdb46c13a",
+    "bytes": 104
+  },
+  "SLANet_plus/.cache/huggingface/trees/bae6e5f8c3c4e7da0c0b7639fdf3228fe76184e2.json": {
+    "sha256": "125ff5c37f48bb391b1bfb85a06dded51712238427cf2ae082b421ea2ec51fc1",
+    "bytes": 870
+  },
+  "SLANeXt_wired/.cache/huggingface/.gitignore": {
+    "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "bytes": 1
+  },
+  "SLANeXt_wired/.cache/huggingface/CACHEDIR.TAG": {
+    "sha256": "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f",
+    "bytes": 195
+  },
+  "SLANeXt_wired/.cache/huggingface/download/.gitattributes.metadata": {
+    "sha256": "d3a6fb47518aa0e1d75265bdfa1481c78c5d40ff49d58d7b399474e7320eae61",
+    "bytes": 103
+  },
+  "SLANeXt_wired/.cache/huggingface/download/config.json.metadata": {
+    "sha256": "e281f0efcacb9b2e485ca7e9a8a6f2149a79d12b31bb9b44cb7a1fac5aa47b28",
+    "bytes": 104
+  },
+  "SLANeXt_wired/.cache/huggingface/download/inference.json.metadata": {
+    "sha256": "954655d69c9a788807ed776534bd88b613e7a56ebda06e7ddb717dd2d72c4c2a",
+    "bytes": 104
+  },
+  "SLANeXt_wired/.cache/huggingface/download/inference.pdiparams.metadata": {
+    "sha256": "3735becc18e9ed95f3fcd426f06298ce14fdfa78e3c045d0a54f992b3e841c48",
+    "bytes": 127
+  },
+  "SLANeXt_wired/.cache/huggingface/download/inference.yml.metadata": {
+    "sha256": "7b6fc7a9edcad54f128eae72c4d97ed6383afdf7b44d1276f769e1bd96451aa0",
+    "bytes": 103
+  },
+  "SLANeXt_wired/.cache/huggingface/download/README.md.metadata": {
+    "sha256": "7c34941d93e1ca9a464ece8b25cde9ef2ff96115b2e12669655b8e46a7661530",
+    "bytes": 103
+  },
+  "SLANeXt_wired/.cache/huggingface/trees/763069fcda6a065f2171753205a32bf899a88d15.json": {
+    "sha256": "772767f071560f7753e79d9d9fe17226e221dcd25b5513b1491df9692893c9f3",
+    "bytes": 874
+  }
+}

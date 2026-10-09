@@ -1,0 +1,1045 @@
+{
+  "audit_date": "2026-10-09",
+  "audit_scope": "Fase 1, auditoría sin cambios al pipeline",
+  "document_sha256": "728f71eca1e3b926c129dfad1ceb7b755098e1870f05bc6360f3bc54af8ed357",
+  "input_sha256": {
+    "CONTEXT.md": "e20e1fa699156f0040c9905a6e32e75a3b41e1fd76b548c6cdb60204c3887d3c",
+    "documents/PlanEstonia.pdf": "728f71eca1e3b926c129dfad1ceb7b755098e1870f05bc6360f3bc54af8ed357",
+    "README.md": "902edcef74a17fcfb308cc5c538d697be75ba173958db5951234d979b6bd5cdf",
+    "requirements.txt": "4f633ca8024f9ed53407ba1aafc512914d24cf3fd1dfe584b564857b239ef06a",
+    "config/ingestion.json": "9beefb72c3152b3e3c2ddbac27db7c1ff8fa28d94acc220f57e612c3d77a9fe8",
+    "config/pdf_overrides.json": "22100ad8f50783dfdf167187994a5535f672e788f0f97194e8bd735ad9c67647",
+    "scripts/extraction.py": "92f54bfc410bc5cb4eb2a85bf103cf569a65333d6086f4949a31fcca3dc70265",
+    "scripts/normalization.py": "055d228af7360f40e55111e0954813ac14f6c04cb7d3ffddc2c691f0492e2473",
+    "scripts/chunking.py": "719b24e8ae0f8b773798a07b34cbdedabf5decf842a7ab2b82717f586293a413",
+    "scripts/ingest.py": "a6c2814a2f0f3302ae66746ac6022e9c2edc7de592653354ece81e198188a909",
+    "tests/test_pipeline.py": "00fa3575562b10cd8ceea3367f33a4c566aa2a197a1c13184c9ce57afe10550b",
+    "data/chunks.jsonl": "ca7ea8df2209fef9b63fd2e0a0e90b9ee6e697883afc980d84b3bf0f2506f9d2",
+    "data/chunks_preview.md": "1bf1b04927a11751cc205d1659dd5716432b4b1287ff6c05518ca8901556206e",
+    "data/ingestion_report.json": "138d70a19f7de3a615fc7e7cefb996ebdee6aa01125be69e1608374fac5579f7",
+    "data/pages.jsonl": "2b5f76039caa0e36ac50c0059205710c7732beeebc0987204c053d4cd2212d84",
+    "data/phase1_delivery.md": "959ec249b31d136a4b697d923060659f0362dc535e0314eda86c89f7c1660054",
+    "data/representative_chunks.jsonl": "39fbabd50a7b95728d4cd9868cd1d6995746d5851d77f7538a797c5281d39e17",
+    "data/test_results.txt": "39aab00b53b9da0d1fcd567dc5cbcfd26ca49dab9fbabbf429d40f4170a58897"
+  },
+  "corpus": {
+    "pdf_pages": 159,
+    "page_records": 159,
+    "chunks": 376,
+    "blocks": 1631,
+    "native_blocks": 1623,
+    "visual_transcription_blocks": 8,
+    "source_spans": 1856,
+    "stored_table_body_rows": 128,
+    "accepted_table_blocks": 17,
+    "table_chunks": 15,
+    "tokens": {
+      "min": 2,
+      "max": 637,
+      "mean": 264.46276595744683,
+      "median": 249.5
+    },
+    "chunks_below_100_tokens": 102,
+    "heading_only_chunks": 56,
+    "multipage_chunks": 88,
+    "chunks_with_overlap": 73,
+    "chunks_with_unstructured_table_warning": 35,
+    "pages_without_extractable_text": [
+      1,
+      6,
+      36,
+      39,
+      58,
+      130,
+      140,
+      151
+    ],
+    "page_warning_counts": {
+      "no_extractable_text": 8,
+      "image_content_not_extracted": 12,
+      "reviewed_heading_transcription": 8,
+      "zero_width_spaces_removed": 149,
+      "table_candidates_rejected": 20
+    },
+    "pages_with_warnings": 157
+  },
+  "automated_checks": {
+    "page_numbers_contiguous": true,
+    "all_page_document_hashes_match": true,
+    "report_document_hash_matches": true,
+    "empty_chunks": 0,
+    "all_chunks_reconstructed_from_source_spans": true,
+    "errors_by_check": {},
+    "uncovered_block_ids": [],
+    "native_bbox_errors": [],
+    "fresh_pdf_raw_text_mismatches": [],
+    "native_digit_multiset_mismatch_pages": [],
+    "native_nonspace_character_multiset_mismatch_pages": [],
+    "preview_missing_chunk_text_ids": [],
+    "representative_lines_exact_copies": true,
+    "report_counts_match": true,
+    "scope_note": "Trazabilidad sintáctica y cobertura de la capa nativa, no equivalencia semántica con la imagen del PDF. Los multiconjuntos no verifican orden, asociación de columnas ni información rasterizada. Las cabeceras se reconstruyen desde el esquema almacenado: no valida su rol real."
+  },
+  "manual_sample": {
+    "selection": "intencional por tipos y riesgos; no aleatoria ni estimador estadístico",
+    "pages_visually_reviewed": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      32,
+      41,
+      42,
+      44,
+      47,
+      48,
+      49,
+      50,
+      52,
+      54,
+      55,
+      56,
+      67,
+      68,
+      77,
+      78,
+      80,
+      94,
+      95,
+      96,
+      97,
+      121,
+      122,
+      131,
+      138,
+      141,
+      142,
+      150,
+      155
+    ],
+    "page_count": 41,
+    "chunks_reviewed": [
+      {
+        "id": "chunk-000004",
+        "pages": [
+          3
+        ],
+        "token_count": 465,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000005",
+        "pages": [
+          3,
+          4
+        ],
+        "token_count": 185,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000008",
+        "pages": [
+          5
+        ],
+        "token_count": 88,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000009",
+        "pages": [
+          5
+        ],
+        "token_count": 76,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000010",
+        "pages": [
+          6
+        ],
+        "token_count": 14,
+        "content_types": [
+          "heading"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000013",
+        "pages": [
+          7
+        ],
+        "token_count": 213,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000016",
+        "pages": [
+          9
+        ],
+        "token_count": 11,
+        "content_types": [
+          "heading"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000017",
+        "pages": [
+          9,
+          10
+        ],
+        "token_count": 185,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000018",
+        "pages": [
+          11
+        ],
+        "token_count": 103,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000024",
+        "pages": [
+          11
+        ],
+        "token_count": 92,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000026",
+        "pages": [
+          11,
+          12,
+          13
+        ],
+        "token_count": 472,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000028",
+        "pages": [
+          13,
+          14
+        ],
+        "token_count": 462,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000031",
+        "pages": [
+          14
+        ],
+        "token_count": 89,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000032",
+        "pages": [
+          14
+        ],
+        "token_count": 66,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000033",
+        "pages": [
+          15
+        ],
+        "token_count": 446,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000034",
+        "pages": [
+          15
+        ],
+        "token_count": 213,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000087",
+        "pages": [
+          32
+        ],
+        "token_count": 482,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [
+          "unstructured_table_region"
+        ],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000088",
+        "pages": [
+          32
+        ],
+        "token_count": 151,
+        "content_types": [
+          "note",
+          "paragraph"
+        ],
+        "warnings": [
+          "unstructured_table_region"
+        ],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000103",
+        "pages": [
+          41,
+          42
+        ],
+        "token_count": 508,
+        "content_types": [
+          "list",
+          "paragraph"
+        ],
+        "warnings": [
+          "unstructured_table_region"
+        ],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000104",
+        "pages": [
+          42
+        ],
+        "token_count": 324,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [
+          "unstructured_table_region"
+        ],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000111",
+        "pages": [
+          44
+        ],
+        "token_count": 155,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000118",
+        "pages": [
+          47
+        ],
+        "token_count": 351,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000123",
+        "pages": [
+          48
+        ],
+        "token_count": 380,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000125",
+        "pages": [
+          49
+        ],
+        "token_count": 363,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [
+          "unstructured_table_region"
+        ],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000128",
+        "pages": [
+          49,
+          50
+        ],
+        "token_count": 225,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000131",
+        "pages": [
+          50
+        ],
+        "token_count": 308,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000138",
+        "pages": [
+          52
+        ],
+        "token_count": 277,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000144",
+        "pages": [
+          54
+        ],
+        "token_count": 483,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000146",
+        "pages": [
+          54
+        ],
+        "token_count": 306,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000147",
+        "pages": [
+          55
+        ],
+        "token_count": 80,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000150",
+        "pages": [
+          56
+        ],
+        "token_count": 494,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000151",
+        "pages": [
+          56
+        ],
+        "token_count": 165,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000175",
+        "pages": [
+          67,
+          68
+        ],
+        "token_count": 164,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000195",
+        "pages": [
+          77,
+          78
+        ],
+        "token_count": 492,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000196",
+        "pages": [
+          78
+        ],
+        "token_count": 353,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000200",
+        "pages": [
+          80
+        ],
+        "token_count": 520,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000201",
+        "pages": [
+          80
+        ],
+        "token_count": 151,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000229",
+        "pages": [
+          94,
+          95
+        ],
+        "token_count": 502,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000230",
+        "pages": [
+          95,
+          96
+        ],
+        "token_count": 513,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000231",
+        "pages": [
+          96,
+          97
+        ],
+        "token_count": 399,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000290",
+        "pages": [
+          121,
+          122
+        ],
+        "token_count": 637,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000311",
+        "pages": [
+          131
+        ],
+        "token_count": 528,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [
+          "unstructured_table_region"
+        ],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000312",
+        "pages": [
+          131
+        ],
+        "token_count": 494,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [
+          "unstructured_table_region"
+        ],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000332",
+        "pages": [
+          141,
+          142
+        ],
+        "token_count": 404,
+        "content_types": [
+          "paragraph"
+        ],
+        "warnings": [
+          "unstructured_table_region"
+        ],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000333",
+        "pages": [
+          142
+        ],
+        "token_count": 436,
+        "content_types": [
+          "table"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000334",
+        "pages": [
+          142
+        ],
+        "token_count": 33,
+        "content_types": [
+          "note"
+        ],
+        "warnings": [],
+        "all_source_pages_visually_reviewed": true
+      },
+      {
+        "id": "chunk-000349",
+        "pages": [
+          150
+        ],
+        "token_count": 535,
+        "content_types": [
+          "heading",
+          "paragraph"
+        ],
+        "warnings": [
+          "unstructured_table_region"
+        ],
+        "all_source_pages_visually_reviewed": true
+      }
+    ],
+    "chunk_count": 47,
+    "accepted_table_region_ids_visually_reviewed": [
+      "p011-b011",
+      "p011-b013",
+      "p012-b001",
+      "p013-b001",
+      "p013-b003",
+      "p014-b001",
+      "p014-b005",
+      "p044-b007",
+      "p047-b003",
+      "p048-b005",
+      "p050-b006",
+      "p052-b006",
+      "p054-b003",
+      "p054-b006",
+      "p055-b001",
+      "p056-b003",
+      "p142-b010"
+    ],
+    "accepted_table_region_count": 17,
+    "all_sample_chunks_have_all_pages_reviewed": true
+  },
+  "confirmed_quality_issues": {
+    "program_markers_detected_by_literal_pattern": 32,
+    "program_markers_not_classified_as_heading": [
+      {
+        "block_id": "p077-b008",
+        "number": "3",
+        "page": 77,
+        "content_type": "paragraph",
+        "text": "Programa 3 · Quito sin perder el tiempo Congestion, gestion del transito y tiempos de desplazamiento"
+      },
+      {
+        "block_id": "p095-b008",
+        "number": "5",
+        "page": 95,
+        "content_type": "paragraph",
+        "text": "Programa 5 · Quito crece sin destruirse Suelo, expansion urbana y ecosistemas"
+      }
+    ],
+    "program_subsection_mismatches": [
+      {
+        "chunk_id": "chunk-000195",
+        "pages": [
+          77,
+          78
+        ],
+        "subsection": "Programa 2 · Quito cubierto y conectado",
+        "actual_program_markers": [
+          "p077-b008"
+        ]
+      },
+      {
+        "chunk_id": "chunk-000196",
+        "pages": [
+          78
+        ],
+        "subsection": "Programa 2 · Quito cubierto y conectado",
+        "actual_program_markers": [
+          "p077-b008"
+        ]
+      },
+      {
+        "chunk_id": "chunk-000229",
+        "pages": [
+          94,
+          95
+        ],
+        "subsection": "Programa 4 · Quito se vuelve verde de verdad Verde urbano, aire y clima",
+        "actual_program_markers": [
+          "p095-b008"
+        ]
+      },
+      {
+        "chunk_id": "chunk-000230",
+        "pages": [
+          95,
+          96
+        ],
+        "subsection": "Programa 4 · Quito se vuelve verde de verdad Verde urbano, aire y clima",
+        "actual_program_markers": [
+          "p095-b008"
+        ]
+      },
+      {
+        "chunk_id": "chunk-000231",
+        "pages": [
+          96,
+          97
+        ],
+        "subsection": "Programa 4 · Quito se vuelve verde de verdad Verde urbano, aire y clima",
+        "actual_program_markers": [
+          "p095-b008"
+        ]
+      }
+    ],
+    "program_subsection_mismatch_chunks": 5,
+    "accepted_tables_with_confirmed_data_row_as_header": [
+      {
+        "block_id": "p055-b001",
+        "chunk_id": "chunk-000147",
+        "page": 55,
+        "previous_table": "p054-b006",
+        "count": 1
+      }
+    ],
+    "projection_note_separated_from_table": {
+      "table_chunk": "chunk-000031",
+      "note_chunk": "chunk-000032",
+      "page": 14
+    },
+    "confirmed_raster_data_omission_pages": [
+      7,
+      9,
+      10
+    ],
+    "known_rejected_table_candidate_count": 72,
+    "known_rejected_table_candidate_pages": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      42,
+      49,
+      50,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      142,
+      145,
+      146,
+      147,
+      150
+    ],
+    "note": "Las cantidades de defectos confirmados no son un censo de todos los defectos visuales del documento."
+  },
+  "existing_tests": {
+    "command": ".\\.venv\\Scripts\\python.exe -m unittest discover -s tests -v",
+    "tests_run": 20,
+    "duration_seconds": 31.883,
+    "status": "passed",
+    "failures": 0,
+    "errors": 0,
+    "includes_full_pipeline_byte_reproducibility": true,
+    "limitation": "No cubren roles de cabecera, programas en cursiva, notas asociadas ni datos en imágenes.",
+    "result_summary": "Ran 20 tests in 31.883s; OK"
+  },
+  "decision": {
+    "ready_to_close_phase_1": false,
+    "reason": "Defectos críticos de estructura y asociación semántica confirmados; ver quality_audit.md.",
+    "pipeline_modified": false,
+    "embeddings_or_vector_database_or_llm_implemented": false
+  },
+  "manual_findings": [
+    {
+      "id": "F01",
+      "severity": "critico",
+      "title": "Fila de datos promovida a cabecera",
+      "pages": [
+        54,
+        55
+      ],
+      "chunk_ids": [
+        "chunk-000146",
+        "chunk-000147"
+      ],
+      "status": "confirmed_not_corrected"
+    },
+    {
+      "id": "F02",
+      "severity": "critico",
+      "title": "Programas no reconocidos y contexto incorrecto",
+      "pages": [
+        77,
+        78,
+        94,
+        95,
+        96,
+        97
+      ],
+      "chunk_ids": [
+        "chunk-000195",
+        "chunk-000196",
+        "chunk-000229",
+        "chunk-000230",
+        "chunk-000231"
+      ],
+      "status": "confirmed_not_corrected"
+    },
+    {
+      "id": "F03",
+      "severity": "critico",
+      "title": "Columnas y extremos de intervalos entrelazados",
+      "pages": [
+        32,
+        131,
+        142,
+        150
+      ],
+      "chunk_ids": [
+        "chunk-000087",
+        "chunk-000088",
+        "chunk-000311",
+        "chunk-000312",
+        "chunk-000332",
+        "chunk-000349"
+      ],
+      "status": "confirmed_not_corrected"
+    },
+    {
+      "id": "F04",
+      "severity": "medio",
+      "title": "Nota de interpolacion separada de su tabla",
+      "pages": [
+        14
+      ],
+      "chunk_ids": [
+        "chunk-000031",
+        "chunk-000032"
+      ],
+      "status": "confirmed_not_corrected"
+    },
+    {
+      "id": "F05",
+      "severity": "medio",
+      "title": "Palabras fragmentadas y diacriticos degradados",
+      "pages": [
+        3,
+        5,
+        50
+      ],
+      "chunk_ids": [
+        "chunk-000004",
+        "chunk-000008",
+        "chunk-000009",
+        "chunk-000131"
+      ],
+      "status": "confirmed_not_corrected"
+    },
+    {
+      "id": "F06",
+      "severity": "medio",
+      "title": "Enfasis tratado como encabezado",
+      "pages": [
+        3
+      ],
+      "chunk_ids": [
+        "chunk-000004",
+        "chunk-000005"
+      ],
+      "status": "confirmed_not_corrected"
+    },
+    {
+      "id": "F07",
+      "severity": "medio",
+      "title": "Datos en imagen ausentes de la cobertura textual",
+      "pages": [
+        7,
+        9,
+        10
+      ],
+      "chunk_ids": [
+        "chunk-000013",
+        "chunk-000016",
+        "chunk-000017"
+      ],
+      "status": "confirmed_not_corrected"
+    },
+    {
+      "id": "F08",
+      "severity": "bajo",
+      "title": "Salto artificial en continuacion de parrafo",
+      "pages": [
+        49,
+        50
+      ],
+      "chunk_ids": [
+        "chunk-000128"
+      ],
+      "status": "confirmed_not_corrected"
+    },
+    {
+      "id": "F09",
+      "severity": "bajo",
+      "title": "Diagnosticos sin distincion de estado o gravedad",
+      "pages": [],
+      "chunk_ids": [],
+      "status": "confirmed_not_corrected"
+    }
+  ],
+  "manual_findings_by_severity": {
+    "critico": 3,
+    "medio": 4,
+    "bajo": 2
+  }
+}

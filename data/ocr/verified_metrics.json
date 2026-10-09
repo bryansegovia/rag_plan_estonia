@@ -1,0 +1,273 @@
+{
+  "scope": "Verified reference subset only; exact labels are not series interpretation",
+  "document_sha256": "728f71eca1e3b926c129dfad1ceb7b755098e1870f05bc6360f3bc54af8ed357",
+  "graph_label_recognition": [
+    {
+      "region": "p007",
+      "engine": "tesseract",
+      "field": "years",
+      "expected": 11,
+      "exact_found": 11,
+      "missing_or_corrupted": []
+    },
+    {
+      "region": "p007",
+      "engine": "tesseract",
+      "field": "values",
+      "expected": 11,
+      "exact_found": 11,
+      "missing_or_corrupted": []
+    },
+    {
+      "region": "p009-a",
+      "engine": "tesseract",
+      "field": "selected_labels",
+      "expected": 6,
+      "exact_found": 1,
+      "missing_or_corrupted": [
+        "43,8%",
+        "25,5%",
+        "16,8%",
+        "37,6%",
+        "21,4%"
+      ]
+    },
+    {
+      "region": "p009-b",
+      "engine": "tesseract",
+      "field": "selected_labels",
+      "expected": 6,
+      "exact_found": 2,
+      "missing_or_corrupted": [
+        "17,9%",
+        "9,5%",
+        "5,6%",
+        "8,3%"
+      ]
+    },
+    {
+      "region": "p007",
+      "engine": "paddle",
+      "field": "years",
+      "expected": 11,
+      "exact_found": 11,
+      "missing_or_corrupted": []
+    },
+    {
+      "region": "p007",
+      "engine": "paddle",
+      "field": "values",
+      "expected": 11,
+      "exact_found": 11,
+      "missing_or_corrupted": []
+    },
+    {
+      "region": "p009-a",
+      "engine": "paddle",
+      "field": "selected_labels",
+      "expected": 6,
+      "exact_found": 0,
+      "missing_or_corrupted": [
+        "43,8%",
+        "25,5%",
+        "16,8%",
+        "37,6%",
+        "21,4%",
+        "13,8%"
+      ]
+    },
+    {
+      "region": "p009-b",
+      "engine": "paddle",
+      "field": "selected_labels",
+      "expected": 6,
+      "exact_found": 2,
+      "missing_or_corrupted": [
+        "9,5%",
+        "5,6%",
+        "8,3%",
+        "3,0%"
+      ]
+    }
+  ],
+  "labor_table": {
+    "tesseract": {
+      "method": "Tesseract on manually bounded cells",
+      "numeric_cells": 20,
+      "exact_numeric_cells": 12,
+      "cell_errors": [
+        {
+          "row": 2,
+          "column": 1,
+          "expected": "35,2",
+          "actual": ""
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "expected": "32,1",
+          "actual": ""
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "expected": "34,3",
+          "actual": ""
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "expected": "17,7",
+          "actual": "17,1"
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "expected": "4,1",
+          "actual": ""
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "expected": "2,9",
+          "actual": ""
+        },
+        {
+          "row": 4,
+          "column": 4,
+          "expected": "3,1",
+          "actual": ""
+        },
+        {
+          "row": 4,
+          "column": 5,
+          "expected": "3,1",
+          "actual": ""
+        }
+      ],
+      "row_labels_exact": 4,
+      "period_headers_exact": 5,
+      "percent_unit_preserved": true
+    },
+    "paddle": {
+      "method": "PP-StructureV3 HTML",
+      "numeric_cells": 20,
+      "exact_numeric_cells": 2,
+      "cell_errors": [
+        {
+          "row": 1,
+          "column": 1,
+          "expected": "65,4",
+          "actual": "65. -"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "expected": "64,2",
+          "actual": ""
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "expected": "64,4",
+          "actual": ""
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "expected": "65,9",
+          "actual": "65, I"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "expected": "35,2",
+          "actual": "35,"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "expected": "37,1",
+          "actual": "7"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "expected": "32,1",
+          "actual": ""
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "expected": "34,3",
+          "actual": ""
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "expected": "36,6",
+          "actual": "36,"
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "expected": "20,9",
+          "actual": ""
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "expected": "17,7",
+          "actual": ""
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "expected": "19,6",
+          "actual": ""
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "expected": "18,3",
+          "actual": ""
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "expected": "4,1",
+          "actual": "1"
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "expected": "3,1",
+          "actual": ""
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "expected": "2,9",
+          "actual": ""
+        },
+        {
+          "row": 4,
+          "column": 4,
+          "expected": "3,1",
+          "actual": ""
+        },
+        {
+          "row": 4,
+          "column": 5,
+          "expected": "3,1",
+          "actual": "I"
+        }
+      ],
+      "row_labels_exact": 4,
+      "period_headers_exact": 5,
+      "percent_unit_preserved": false
+    }
+  },
+  "series_interpretation": "Not performed; no inferred values, confidence bands or automatic series mappings",
+  "eligible_for_automatic_ingestion": false
+}

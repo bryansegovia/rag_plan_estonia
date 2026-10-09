@@ -1,0 +1,117 @@
+{
+  "audit_date": "2026-10-09",
+  "scope": "After Phase 1 corrections; no OCR candidates ingested",
+  "document_sha256": "728f71eca1e3b926c129dfad1ceb7b755098e1870f05bc6360f3bc54af8ed357",
+  "baseline": "quality_metrics_before_corrections.json",
+  "corpus": {
+    "pages": 159,
+    "chunks": 381,
+    "blocks": 1598,
+    "tables": 21,
+    "program_markers": 32,
+    "program_markers_not_heading": 0,
+    "multipage_chunks": 88,
+    "tokens": {
+      "min": 2,
+      "max": 637,
+      "mean": 261.3490813648294,
+      "median": 248
+    },
+    "pages_without_extractable_text": [
+      1,
+      6,
+      36,
+      39,
+      58,
+      130,
+      140,
+      151
+    ],
+    "chunks_with_limited_relational_coverage": [
+      "chunk-000084",
+      "chunk-000085",
+      "chunk-000089",
+      "chunk-000090",
+      "chunk-000091",
+      "chunk-000092",
+      "chunk-000093",
+      "chunk-000094",
+      "chunk-000103",
+      "chunk-000104",
+      "chunk-000125",
+      "chunk-000315",
+      "chunk-000316",
+      "chunk-000317",
+      "chunk-000318",
+      "chunk-000319",
+      "chunk-000320",
+      "chunk-000321",
+      "chunk-000322",
+      "chunk-000323",
+      "chunk-000324",
+      "chunk-000325",
+      "chunk-000326",
+      "chunk-000327",
+      "chunk-000342",
+      "chunk-000344",
+      "chunk-000346",
+      "chunk-000347",
+      "chunk-000348"
+    ],
+    "limited_relational_pages": [
+      31,
+      33,
+      34,
+      35,
+      41,
+      42,
+      49,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      145,
+      146,
+      147
+    ],
+    "informative_images_not_extracted_pages": [
+      7,
+      9,
+      10
+    ],
+    "ocr_blocks": 0
+  },
+  "verification": {
+    "errors_by_check": {},
+    "all_chunks_reconstructed": true,
+    "all_source_characters_and_rows_covered": true,
+    "protected_inputs_unchanged": true,
+    "scope_note": "Native character multisets do not verify reading order, visual diacritics or raster data."
+  },
+  "findings": {
+    "F01": "resolved",
+    "F02": "resolved",
+    "F03": "target_regions_resolved_other_regions_limited",
+    "F04": "resolved",
+    "F05": "three_verified_whitespace_joins_resolved_diacritics_pending",
+    "F06": "resolved",
+    "F07": "ocr_evaluated_no_candidates_ingested",
+    "F08": "resolved_verified_boundary_only",
+    "F09": "resolved"
+  },
+  "ready_to_close_phase_1": false,
+  "reason": "Visual-data coverage and native diacritics remain limited; unreviewed tables are explicitly ineligible for relational use.",
+  "tests": {
+    "count": 37,
+    "duration_seconds": 38.795,
+    "passed": true
+  },
+  "derived_sha256": {
+    "pages.jsonl": "cc66ea184ffa3024404ccf22e8def7e4c67fb807c2db7446cdaa7bc105053fa7",
+    "chunks.jsonl": "3088ab471fb44e3cf61a35a15052a58c7847fae1cbe383fa20939cdf551cd70d",
+    "ingestion_report.json": "12973c16ba6ef81296de0f1579d4dee4ac49fc781ff93ab853b1339d396d76f6",
+    "chunks_preview.md": "a948d48203ef21180e542bc20799aa5f298ca1f2b26b2b74acef326ddb95c0f0"
+  }
+}

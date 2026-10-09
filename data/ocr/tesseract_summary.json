@@ -1,0 +1,64 @@
+{
+  "engine": "tesseract",
+  "document_sha256": "728f71eca1e3b926c129dfad1ceb7b755098e1870f05bc6360f3bc54af8ed357",
+  "regions": [
+    {
+      "page": 7,
+      "bbox": [
+        85.05,
+        298.58,
+        510.3,
+        516.83
+      ],
+      "duration_seconds": 0.2337533999234438,
+      "cpu_seconds": 0.234375,
+      "peak_process_rss_mb": 81.79296875
+    },
+    {
+      "page": 9,
+      "bbox": [
+        85.05,
+        113.05,
+        571.6,
+        386.79
+      ],
+      "duration_seconds": 0.8058273999486119,
+      "cpu_seconds": 0.765625,
+      "peak_process_rss_mb": 95.80859375
+    },
+    {
+      "page": 9,
+      "bbox": [
+        85.05,
+        414.94,
+        593.75,
+        641.43
+      ],
+      "duration_seconds": 0.52865229989402,
+      "cpu_seconds": 0.515625,
+      "peak_process_rss_mb": 95.80859375
+    },
+    {
+      "page": 10,
+      "bbox": [
+        85.05,
+        122.17,
+        565.65,
+        343.4
+      ],
+      "duration_seconds": 0.19680779986083508,
+      "cpu_seconds": 0.1875,
+      "peak_process_rss_mb": 95.80859375
+    }
+  ],
+  "ocr_in_definitive_corpus": false,
+  "resources_scope": "RSS sampled every 100ms in this process, excluding other processes; CPU process user+system",
+  "versions": {
+    "pymupdf": "1.28.2",
+    "psutil": "7.2.2"
+  },
+  "initialization_seconds": 0.009831199888139963,
+  "status": "completed",
+  "total_seconds": 1.7828973999712616,
+  "peak_process_rss_mb": 95.80859375
+}

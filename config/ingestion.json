@@ -1,0 +1,11 @@
+{
+  "target_tokens": 500,
+  "max_tokens": 650,
+  "overlap_tokens": 75,
+  "encoding": "cl100k_base",
+  "table_geometry_tolerance": 2.0,
+  "paragraph_gap": 5.0,
+  "repeated_image_min_pages": 10,
+  "margin_repeat_min_pages": 10,
+  "margin_fraction": 0.08
+}

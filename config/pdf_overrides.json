@@ -1,0 +1,215 @@
+{
+  "document": "PlanEstonia.pdf",
+  "document_sha256": "728f71eca1e3b926c129dfad1ceb7b755098e1870f05bc6360f3bc54af8ed357",
+  "review_method": "Transcripción visual de títulos principales; no OCR. No se transcriben lemas ni se interpretan gráficos.",
+  "narrative_regions": {
+    "50": [
+      [
+        85.384,
+        120.98,
+        526.739,
+        219.74
+      ]
+    ]
+  },
+  "headings": {
+    "1": "PLAN ESTONIA",
+    "6": "Diagnóstico del Distrito Metropolitano de Quito",
+    "36": "Objetivos",
+    "39": "Modelo de ciudad y modelo de gestión",
+    "58": "Plan de trabajo plurianual",
+    "130": "Marco legal",
+    "140": "Apartado presupuestario",
+    "151": "Manifiesto"
+  },
+  "reviewed_grids": {
+    "32": [
+      {
+        "x": [
+          85.39,
+          173.43,
+          234.058,
+          294.752,
+          353.351,
+          404.719,
+          455.988,
+          553.374
+        ],
+        "y": [
+          210.581,
+          255.13,
+          282.61,
+          305.49,
+          333.13,
+          356.01,
+          383.57,
+          406.53,
+          434.11,
+          457.07,
+          495.39,
+          518.35
+        ]
+      }
+    ],
+    "131": [
+      {
+        "x": [
+          85.388,
+          175.348,
+          395.357,
+          565.374
+        ],
+        "y": [
+          207.58,
+          221.66,
+          270.05,
+          304.01,
+          332.33,
+          366.545,
+          404.569,
+          428.71,
+          457.03,
+          501.205,
+          529.27,
+          583.405,
+          631.54,
+          655.66,
+          692.856
+        ]
+      }
+    ],
+    "142": [
+      {
+        "x": [
+          85.237,
+          179.245,
+          235.562,
+          310.651,
+          373.225,
+          413.899,
+          576.666
+        ],
+        "y": [
+          98.325,
+          117.096,
+          140.734,
+          163.8,
+          187.627,
+          210.696,
+          234.492
+        ]
+      }
+    ],
+    "150": [
+      {
+        "x": [
+          85.383,
+          170.916,
+          255.056,
+          338.846,
+          422.71,
+          497.394,
+          565.381
+        ],
+        "y": [
+          238.181,
+          262.505,
+          281.21,
+          295.85,
+          314.81,
+          340.339,
+          357.89,
+          385.37
+        ]
+      }
+    ],
+    "55": [
+      {
+        "x": [
+          85.344,
+          251.93,
+          391.87,
+          501.94
+        ],
+        "y": [
+          71.04,
+          83.528,
+          105.98
+        ],
+        "header_from": {
+          "page": 54,
+          "bbox": [
+            85.358,
+            502.81,
+            501.929,
+            717.576
+          ],
+          "expected_header": [
+            "Indicador",
+            "Línea base declarada",
+            "Dirección"
+          ]
+        }
+      }
+    ]
+  },
+  "grid_review_method": "Cell boundaries read from PDF geometry and visually verified; no cell text is transcribed or inferred. Reject on boundary crossing or changed source hash.",
+  "paragraph_emphasis": {
+    "3": [
+      "lo que podemos llegar a ser."
+    ]
+  },
+  "cross_page_continuations": [
+    {
+      "page": 50,
+      "prefix": "de Agentes con el COESCOP",
+      "previous_suffix": "del Cuerpo"
+    }
+  ],
+  "table_notes": [
+    {
+      "page": 14,
+      "table_header": [
+        "Año",
+        "Población total DMQ"
+      ],
+      "note_prefix": "* El valor de 2026"
+    }
+  ],
+  "informative_image_pages": [
+    7,
+    9,
+    10
+  ],
+  "reviewed_cell_whitespace": [
+    {
+      "page": 50,
+      "bbox": [
+        85.384,
+        327.77,
+        526.739,
+        495.19
+      ],
+      "replacements": {
+        "nat ural": "natural",
+        "cuy a": "cuya",
+        "q ue": "que"
+      },
+      "review": "All three joins checked against visible PDF cell text; no accents restored."
+    }
+  ],
+  "table_contexts": [
+    {
+      "page": 150,
+      "table_header": [
+        "Eje",
+        "Aporte municipal",
+        "Terceros",
+        "Total",
+        "Multiplicador de apalancamiento",
+        "Ratio de cobertura"
+      ],
+      "paragraph_prefix": "Ningun eje puede evaluarse por separado."
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "engine": "paddle",
+  "document_sha256": "728f71eca1e3b926c129dfad1ceb7b755098e1870f05bc6360f3bc54af8ed357",
+  "regions": [
+    {
+      "page": 7,
+      "bbox": [
+        85.05,
+        298.58,
+        510.3,
+        516.83
+      ],
+      "duration_seconds": 68.93968249997124,
+      "cpu_seconds": 111.21875,
+      "peak_process_rss_mb": 1388.7109375
+    },
+    {
+      "page": 9,
+      "bbox": [
+        85.05,
+        113.05,
+        571.6,
+        386.79
+      ],
+      "duration_seconds": 86.05537379998714,
+      "cpu_seconds": 143.90625,
+      "peak_process_rss_mb": 1388.7109375
+    },
+    {
+      "page": 9,
+      "bbox": [
+        85.05,
+        414.94,
+        593.75,
+        641.43
+      ],
+      "duration_seconds": 64.32150970003568,
+      "cpu_seconds": 112.34375,
+      "peak_process_rss_mb": 1388.7109375
+    },
+    {
+      "page": 10,
+      "bbox": [
+        85.05,
+        122.17,
+        565.65,
+        343.4
+      ],
+      "duration_seconds": 77.94899559998885,
+      "cpu_seconds": 136.890625,
+      "peak_process_rss_mb": 1388.7109375
+    }
+  ],
+  "ocr_in_definitive_corpus": false,
+  "resources_scope": "RSS sampled every 100ms in this process, excluding other processes; CPU process user+system",
+  "versions": {
+    "pymupdf": "1.28.2",
+    "psutil": "7.2.2",
+    "paddlepaddle": "3.3.1",
+    "paddleocr": "3.7.0",
+    "paddlex": "3.7.2"
+  },
+  "initialization_seconds": 94.61675829999149,
+  "status": "completed",
+  "total_seconds": 391.91814250010066,
+  "peak_process_rss_mb": 1388.7109375
+}

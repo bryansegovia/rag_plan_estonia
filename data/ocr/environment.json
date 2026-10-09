@@ -1,0 +1,62 @@
+{
+  "python": "3.12.1 (tags/v3.12.1:2305ca5, Dec  7 2023, 22:03:25) [MSC v.1937 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "logical_cpus": 16,
+  "physical_cpus": 8,
+  "ram_gb": 15.406089782714844,
+  "isolated_environment_disk_mb": 1108.405876159668,
+  "model_cache_disk_mb": 827.3208589553833,
+  "language_data_sha256": {
+    "eng.traineddata": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "spa.traineddata": "6f2e04d02774a18f01bed44b1111f2cd7f3ba7ac9dc4373cd3f898a40ea6b464"
+  },
+  "source_image_pixels": {
+    "7": [
+      [
+        1722,
+        304
+      ],
+      [
+        1707,
+        421
+      ],
+      [
+        790,
+        406
+      ]
+    ],
+    "9": [
+      [
+        1722,
+        304
+      ],
+      [
+        1707,
+        421
+      ],
+      [
+        573,
+        322
+      ],
+      [
+        635,
+        282
+      ]
+    ],
+    "10": [
+      [
+        1722,
+        304
+      ],
+      [
+        1707,
+        421
+      ],
+      [
+        620,
+        285
+      ]
+    ]
+  }
+}

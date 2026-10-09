@@ -1,0 +1,42 @@
+test_all_32_program_markers_are_headings_and_never_crossed (test_corrections.CorrectionTests.test_all_32_program_markers_are_headings_and_never_crossed) ... ok
+test_diagnostic_status_and_severity (test_corrections.CorrectionTests.test_diagnostic_status_and_severity) ... ok
+test_financial_table_keeps_unit_and_period_with_every_fragment (test_corrections.CorrectionTests.test_financial_table_keeps_unit_and_period_with_every_fragment) ... ok
+test_financial_total_ranges_preserve_columns (test_corrections.CorrectionTests.test_financial_total_ranges_preserve_columns) ... ok
+test_grid_crossing_glyph_fails_closed (test_corrections.CorrectionTests.test_grid_crossing_glyph_fails_closed) ... ok
+test_indicator_continuation_has_twelve_body_rows (test_corrections.CorrectionTests.test_indicator_continuation_has_twelve_body_rows) ... ok
+test_inherited_header_requires_verified_compatible_source (test_corrections.CorrectionTests.test_inherited_header_requires_verified_compatible_source) ... ok
+test_inline_emphasis_remains_in_same_paragraph (test_corrections.CorrectionTests.test_inline_emphasis_remains_in_same_paragraph) ... ok
+test_normalization_keeps_native_digits_on_every_page (test_corrections.CorrectionTests.test_normalization_keeps_native_digits_on_every_page) ... ok
+test_only_verified_cell_whitespace_changed (test_corrections.CorrectionTests.test_only_verified_cell_whitespace_changed) ... ok
+test_previously_accepted_native_tables_preserved (test_corrections.CorrectionTests.test_previously_accepted_native_tables_preserved) ... ok
+test_programs_3_and_5_context (test_corrections.CorrectionTests.test_programs_3_and_5_context) ... ok
+test_reviewed_legal_cells_do_not_interleave (test_corrections.CorrectionTests.test_reviewed_legal_cells_do_not_interleave) ... ok
+test_security_and_comparison_grids (test_corrections.CorrectionTests.test_security_and_comparison_grids) ... ok
+test_table_and_interpolation_note_retrieved_together (test_corrections.CorrectionTests.test_table_and_interpolation_note_retrieved_together) ... ok
+test_unreviewed_table_and_informative_image_limitations_explicit (test_corrections.CorrectionTests.test_unreviewed_table_and_informative_image_limitations_explicit) ... ok
+test_verified_page_continuation_has_single_space_and_two_sources (test_corrections.CorrectionTests.test_verified_page_continuation_has_single_space_and_two_sources) ... ok
+test_all_blocks_represented_without_dropped_rows_or_words (test_pipeline.FullDocumentTests.test_all_blocks_represented_without_dropped_rows_or_words) ... ok
+test_all_pages_including_empty_native_pages (test_pipeline.FullDocumentTests.test_all_pages_including_empty_native_pages) ... ok
+test_ambiguous_table_region_remains_explicitly_unstructured (test_pipeline.FullDocumentTests.test_ambiguous_table_region_remains_explicitly_unstructured) ... ok
+test_content_types_and_warning_report (test_pipeline.FullDocumentTests.test_content_types_and_warning_report) ... ok
+test_document_and_chunk_sha256 (test_pipeline.FullDocumentTests.test_document_and_chunk_sha256) ... ok
+test_full_pipeline_is_byte_reproducible (test_pipeline.FullDocumentTests.test_full_pipeline_is_byte_reproducible) ... ok
+test_known_phrases_and_small_chunks (test_pipeline.FullDocumentTests.test_known_phrases_and_small_chunks) ... ok
+test_raw_and_normalized_text_are_separate (test_pipeline.FullDocumentTests.test_raw_and_normalized_text_are_separate) ... ok
+test_table_values_and_frame_treatment (test_pipeline.FullDocumentTests.test_table_values_and_frame_treatment) ... ok
+test_valid_chunk_provenance_and_token_count (test_pipeline.FullDocumentTests.test_valid_chunk_provenance_and_token_count) ... ok
+test_ambiguous_geometry_rejected_before_cell_assignment (test_pipeline.StructuralTests.test_ambiguous_geometry_rejected_before_cell_assignment) ... ok
+test_chunk_hash_content_and_provenance_sensitive (test_pipeline.StructuralTests.test_chunk_hash_content_and_provenance_sensitive) ... ok
+test_decimal_not_split_as_sentence (test_pipeline.StructuralTests.test_decimal_not_split_as_sentence) ... ok
+test_long_block_split_covers_every_word (test_pipeline.StructuralTests.test_long_block_split_covers_every_word) ... ok
+test_normalization_preserves_values_and_accents (test_pipeline.StructuralTests.test_normalization_preserves_values_and_accents) ... ok
+test_only_zero_advance_spaces_removed (test_pipeline.StructuralTests.test_only_zero_advance_spaces_removed) ... ok
+test_overlap_preserves_page_and_offsets (test_pipeline.StructuralTests.test_overlap_preserves_page_and_offsets) ... ok
+test_override_cannot_apply_to_changed_pdf (test_pipeline.StructuralTests.test_override_cannot_apply_to_changed_pdf) ... ok
+test_small_sections_never_combined (test_pipeline.StructuralTests.test_small_sections_never_combined) ... ok
+test_wrapped_bold_sentence_not_fragmented_into_headings (test_pipeline.StructuralTests.test_wrapped_bold_sentence_not_fragmented_into_headings) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 38.795s
+
+OK

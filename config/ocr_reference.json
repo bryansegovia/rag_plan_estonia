@@ -1,0 +1,97 @@
+{
+  "document_sha256": "728f71eca1e3b926c129dfad1ceb7b755098e1870f05bc6360f3bc54af8ed357",
+  "method": "Manually read from rendered original PDF. Graph subset: first and last labels of the three central series only, not confidence bands. Labels are not automatically interpreted as series.",
+  "p007": {
+    "years": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+    ],
+    "values": [
+      "500",
+      "534",
+      "521",
+      "575",
+      "608",
+      "1.039",
+      "2.156",
+      "3.715",
+      "3.153",
+      "4.659",
+      "4.154"
+    ],
+    "period": "Cifras del primer semestre de cada año"
+  },
+  "p009-a": {
+    "selected_labels": [
+      "43,8%",
+      "25,5%",
+      "16,8%",
+      "37,6%",
+      "21,4%",
+      "13,8%"
+    ]
+  },
+  "p009-b": {
+    "selected_labels": [
+      "17,9%",
+      "9,5%",
+      "5,6%",
+      "19,7%",
+      "8,3%",
+      "3,0%"
+    ]
+  },
+  "p010": {
+    "header": [
+      "Indicadores Nacionales (en % respecto a la PEA)",
+      "may-25",
+      "feb-26",
+      "mar-26",
+      "abr-26",
+      "may-26"
+    ],
+    "rows": [
+      [
+        "Tasa de participación global",
+        "65,4",
+        "64,2",
+        "64,4",
+        "65,3",
+        "65,9"
+      ],
+      [
+        "Tasa de empleo adecuado",
+        "35,2",
+        "37,1",
+        "32,1",
+        "34,3",
+        "36,6"
+      ],
+      [
+        "Tasa de subempleo",
+        "20,9",
+        "17,7",
+        "19,6",
+        "19,5",
+        "18,3"
+      ],
+      [
+        "Tasa de desempleo",
+        "4,1",
+        "3,1",
+        "2,9",
+        "3,1",
+        "3,1"
+      ]
+    ]
+  }
+}

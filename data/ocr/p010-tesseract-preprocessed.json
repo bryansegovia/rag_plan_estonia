@@ -1,0 +1,17 @@
+{
+  "origin": "ocr_candidate",
+  "verified_for_ingestion": false,
+  "page": 10,
+  "text": "",
+  "duration_seconds": 0.12728200014680624,
+  "process_rss_mb": 91.1953125,
+  "method": "Tesseract spa+eng via PyMuPDF; Otsu binarization and long ruling line removal",
+  "bbox": [
+    85.05,
+    122.17,
+    565.65,
+    343.4
+  ],
+  "document_sha256": "728f71eca1e3b926c129dfad1ceb7b755098e1870f05bc6360f3bc54af8ed357",
+  "source_image_sha256": "a5c28b039c69788749096e753424cb4dea3e79830895e15b31461b45e220b2f8"
+}
