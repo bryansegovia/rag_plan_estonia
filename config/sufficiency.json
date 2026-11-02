@@ -1,0 +1,15 @@
+{
+  "baseline_config": "config/retrieval.json",
+  "top_k": 5,
+  "threads": 4,
+  "window": 384,
+  "overlap": 96,
+  "batch_size": 4,
+  "max_answer_tokens": 40,
+  "candidates": ["controls_only", "qa", "qa_nli_small", "qa_nli_base"],
+  "qa": {"model": "mrm8488/bert-base-spanish-wwm-cased-finetuned-spa-squad2-es", "revision": "99818221720ac345078458b0b0489d61b21fe137", "weights": "pytorch_model.bin"},
+  "nli_small": {"model": "MoritzLaurer/multilingual-MiniLMv2-L6-mnli-xnli", "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca", "weights": "model.safetensors"},
+  "nli_base": {"model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli", "revision": "8adb042d524ecd5c26d3e3ba0e3fbcf7e2d0864c", "weights": "model.safetensors"},
+  "development_policy": "Choose the development operating point with maximum F0.5; tie-break by fewer false_accept, then higher recall, then more conservative margins. Never tune on evaluation. Compare abstain-all explicitly.",
+  "repetitions": 2
+}

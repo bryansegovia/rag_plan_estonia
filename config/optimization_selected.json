@@ -1,0 +1,5 @@
+{
+  "strategy": "dense",
+  "comparison": "data/phase21/comparison.json",
+  "baseline_preserved": true
+}

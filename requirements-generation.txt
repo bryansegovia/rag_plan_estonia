@@ -1,0 +1,2 @@
+# Install after requirements-retrieval.txt in the existing retrieval environment.
+google-genai==2.29.0

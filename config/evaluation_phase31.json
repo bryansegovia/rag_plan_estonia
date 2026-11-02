@@ -1,0 +1,26 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "question_count": 100,
+  "repetitions": 1,
+  "max_attempts_per_case": 3,
+  "global_attempt_limit": 150,
+  "minimum_request_interval_seconds": 5,
+  "backoff_429_seconds": [15, 30],
+  "backoff_503_seconds": [5, 15],
+  "jitter_seconds": 1,
+  "maximum_retry_wait_seconds": 120,
+  "timeout_retry": false,
+  "fallback": false,
+  "acceptance": {
+    "false_accept_max": 0,
+    "unsupported_claim_max": 0,
+    "acceptance_recall_min": 0.9,
+    "category_acceptance_recall_min": 0.8,
+    "answer_correctness_min": 0.95,
+    "citation_validity_min": 1.0,
+    "table_context_completeness_min": 1.0,
+    "technical_completion_min": 0.95,
+    "category_technical_completion_min": 0.9
+  }
+}

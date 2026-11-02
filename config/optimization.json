@@ -1,0 +1,25 @@
+{
+  "baseline_config": "config/retrieval.json",
+  "strategies": ["dense", "hybrid", "dense_rerank", "hybrid_rerank"],
+  "candidate_count": 20,
+  "rrf_k": 60,
+  "bm25_k1": 1.5,
+  "bm25_b": 0.75,
+  "reranker_model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "reranker_revision": "1427fd652930e4ba29e8149678df786c240d8825",
+  "reranker_window": 512,
+  "reranker_overlap": 64,
+  "reranker_batch_size": 4,
+  "threads": 4,
+  "repetitions": 2,
+  "selection_policy": {
+    "lightweight_min_independent_recall_gain": 0.025,
+    "lightweight_min_independent_mrr_gain": 0.03,
+    "reranker_min_independent_recall_gain": 0.05,
+    "reranker_min_independent_mrr_gain": 0.08,
+    "reranker_mean_seconds_budget": 3.0,
+    "reranker_p95_seconds_budget": 5.0,
+    "no_independent_recall_regression": true,
+    "note": "Criterios fijados antes de medir alternativas. No son umbrales de certeza factual."
+  }
+}

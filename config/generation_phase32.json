@@ -1,0 +1,23 @@
+{
+  "schema_version": "phase32.v1",
+  "model": "gemini-3.5-flash-lite",
+  "api_version": "v1beta",
+  "temperature": 0,
+  "max_output_tokens": 4096,
+  "thinking_level_gemini3": "low",
+  "thinking_budget_gemini25": 512,
+  "timeout_ms": 60000,
+  "http_attempts": 1,
+  "minimum_request_interval_seconds": 5,
+  "max_attempts_per_case": 3,
+  "global_attempt_limit": 90,
+  "backoff_429_seconds": [15, 30],
+  "backoff_503_seconds": [5, 15],
+  "jitter_seconds": 1,
+  "maximum_retry_wait_seconds": 120,
+  "fallback": false,
+  "cases": 27,
+  "stages": 2,
+  "quality_retries": false,
+  "cost_policy": "null unless API supplies explicit monetary billing; no external or assumed prices"
+}
