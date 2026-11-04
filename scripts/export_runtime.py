@@ -13,7 +13,7 @@ files = set()
 for line in (ROOT / '.gitignore').read_text(encoding='utf-8').splitlines():
     if line.startswith('!/'):
         name = line[2:]
-        if (ROOT / name).is_file() and not name.lower().endswith('.md'):
+        if (ROOT / name).is_file() and (name == 'README.md' or not name.lower().endswith('.md')):
             files.add(name)
 for name in sorted(files):
     destination = target / name

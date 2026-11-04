@@ -4,7 +4,7 @@
 /config/*
 !/data/
 /data/*
-/docs/
+!/docs/
 /docs/*
 *.md
 !/documents/
@@ -217,6 +217,13 @@ README.md
 !/integration/search.py
 !/integration/presentation.py
 !/integration/catalog.py
+!/README.md
+!/docs/images/
+/docs/images/*
+!/docs/images/interfaz.png
+!/docs/images/respuesta-fuentes.png
+!/docs/images/respuesta-fuentes-2.png
+!/docs/images/abstencion.jpg
 !/integration/grounding_transport.py
 !/integration/grounding_prompt.txt
 
