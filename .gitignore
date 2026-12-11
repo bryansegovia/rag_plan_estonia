@@ -227,5 +227,21 @@ README.md
 !/integration/grounding_transport.py
 !/integration/grounding_prompt.txt
 
+# Configuración privada y contexto de asistentes
+**/.env*
+**/AGENTS.md
+**/AGENTS.override.md
+**/CONTEXT.md
+**/DECISIONS.md
+**/PROGRESS.md
+**/CLAUDE.md
+**/GEMINI.md
+**/.ai/
+**/.codex/
+**/.cursor/rules/
+**/.github/copilot-instructions.md
+**/docs/ai/
+/CONTEXTO_PRODUCCION.md
+
 
 
